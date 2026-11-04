@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" role="img"
-     aria-label="How the model is structured. The platform, AMI Biogas International AS, develops and operates each plant and earns development and operating fees, and each plant returns to the platform once its investor is repaid. Each plant is a ring-fenced project company funded by its own asset investor, who takes a contracted return and hands the asset back after about ten years. None of the plant capital comes from the platform.">
+     aria-label="How the model is structured. The platform, AMI Biogas International AS, designs and builds each plant, co-invests in it and runs it, and earns build, development and operating fees. Each plant is its own asset company, which owns the plant while a separate plant company operates it, and the plant returns to the platform after buy-out. Below, a separate investor for each plant invests alongside AMI on the same terms, takes a contracted return, and hands the asset back once its capital has been returned.">
   <style>
     .box  { fill:#14263d; stroke:#33506f; stroke-width:1.4; }
     .ttl  { fill:#ffffff; font-family:'IBM Plex Mono',ui-monospace,Menlo,monospace; font-size:15px; font-weight:500; }
@@ -16,20 +16,20 @@
 
   <rect class="box" x="140" y="14" width="560" height="86" rx="4"/>
   <text class="ttl" x="164" y="44">The platform &#183; AMI Biogas International AS</text>
-  <text class="sub" x="164" y="67">Carries the engineering, development and operating capability.</text>
-  <text class="sub" x="164" y="86">Earns development and operating fees.</text>
+  <text class="sub" x="164" y="67">Designs and builds each plant, co-invests in it, and runs it.</text>
+  <text class="sub" x="164" y="86">Earns build, development and operating fees.</text>
 
   <line class="ln" x1="300" y1="100" x2="300" y2="192" marker-end="url(#ar)"/>
-  <text class="flow" x="288" y="138" text-anchor="end">develops</text>
-  <text class="flow" x="288" y="154" text-anchor="end">each plant</text>
+  <text class="flow" x="288" y="138" text-anchor="end">builds and</text>
+  <text class="flow" x="288" y="154" text-anchor="end">co-invests</text>
 
   <line class="ln" x1="440" y1="192" x2="440" y2="100" marker-end="url(#ar)"/>
   <text class="flow" x="452" y="138">development</text>
   <text class="flow" x="452" y="154">+ operating fees</text>
 
   <rect class="box" x="140" y="194" width="560" height="80" rx="4"/>
-  <text class="ttl" x="164" y="224">Each plant &#8212; a ring-fenced project company</text>
-  <text class="sub" x="164" y="247">Ten now; feedstock secured for around seventy-five.</text>
+  <text class="ttl" x="164" y="224">Each plant &#8212; its own asset company</text>
+  <text class="sub" x="164" y="247">Owns the plant; a separate plant company operates it.</text>
   <text class="sub" x="164" y="266">Sells biomethane, bio-fertiliser and carbon reductions.</text>
 
   <path class="lnd" d="M700 244 H770 V56 H700" marker-end="url(#ar)"/>
@@ -41,7 +41,7 @@
   <text class="flow" x="368" y="326" text-anchor="end">plant equity</text>
 
   <rect class="box" x="140" y="370" width="560" height="80" rx="4"/>
-  <text class="ttl" x="164" y="400">A separate asset investor for every plant</text>
-  <text class="sub" x="164" y="423">Takes a contracted return. Hands the asset back after ~10 years.</text>
-  <text class="sub" x="164" y="442">None of this capital comes from the platform.</text>
+  <text class="ttl" x="164" y="400">A separate investor for every plant</text>
+  <text class="sub" x="164" y="423">Invests alongside AMI, on the same terms, for a contracted return.</text>
+  <text class="sub" x="164" y="442">Hands the asset back once its capital has been returned.</text>
 </svg>

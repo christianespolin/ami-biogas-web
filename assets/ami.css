@@ -143,6 +143,10 @@ main:focus{outline:none}
 .data dd{margin:.35rem 0 0;font-size:.88rem;line-height:1.4;color:var(--text-dim)}
 .section--ink .data dd,.section--blue .data dd{color:var(--on-dark-dim)}
 .data .src{font-family:var(--f-mono);font-size:.68rem;color:var(--slate);margin-top:.45rem}
+.data--stack{grid-template-columns:1fr}
+.data--stack>div{border-right:0;border-bottom:1px solid var(--hairline)}
+.section--ink .data--stack>div,.section--blue .data--stack>div{border-color:var(--hair-blue)}
+.data--stack>div:last-child{border-bottom:0}
 
 /* key/value list */
 .kv{border-top:1px solid var(--hairline)}
@@ -264,6 +268,12 @@ main:focus{outline:none}
 .team__card p{font-size:.86rem;color:var(--text-dim);line-height:1.45}
 .team--depth{grid-template-columns:repeat(3,1fr);margin-top:2.5rem;padding-top:2rem;border-top:1px solid var(--hairline)}
 .team--depth .team__mug{max-width:96px}
+.team--3{grid-template-columns:repeat(3,1fr)}
+.effect .n--tag{text-transform:uppercase;letter-spacing:.06em}
+.ref--text{border:1px solid var(--hairline);border-radius:2px;background:var(--white);padding:1.15rem 1.25rem;display:flex;flex-direction:column;justify-content:center}
+.ref--text h3{font-size:.8rem;font-family:var(--f-mono);font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--slate);margin-bottom:.8rem}
+.ref--text ul{list-style:none;margin:0;padding:0}
+.ref--text li+li{margin-top:.75rem}
 
 /* carbon chart */
 .chart{border:1px solid var(--hairline);border-radius:2px;background:var(--white);padding:clamp(1rem,3vw,1.75rem)}

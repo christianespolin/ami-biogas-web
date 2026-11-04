@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 530" role="img"
+     aria-label="What happens to the dry matter in the digester, per 100 buckets of feedstock at 12 per cent dry solids, on the design basis. About 8.7 buckets leave as biogas. Dry matter falls from 12 buckets to 4.2, a fall of 65 per cent, because the organic fraction becomes methane. Water is almost untouched, 87.1 of 88 buckets, because AMI digests the material and not the water. The total in the tank falls only 9 per cent, to 91.3 buckets. Nitrogen, phosphorus and potassium all stay in the digestate, which is about 2.9 times more concentrated per tonne of dry matter. About nine buckets left the digester, and eight of them were dry matter.">
+  <style>
+    .sans  { font-family:'IBM Plex Sans','Segoe UI',system-ui,sans-serif; }
+    .mono  { font-family:'IBM Plex Mono',ui-monospace,Menlo,monospace; }
+    .lab   { font-size:11.5px; font-weight:500; letter-spacing:.06em; fill:#64748b; }
+    .num   { font-size:36px; font-weight:600; fill:#0d1b2e; }
+    .unit  { font-size:13px; fill:#64748b; }
+    .desc  { font-size:13px; fill:#64748b; }
+    .dlt   { font-size:18px; font-weight:600; }
+    .track { fill:#eef3fb; }
+  </style>
+  <defs>
+    <clipPath id="inner"><rect x="30" y="216" width="368" height="188" rx="11"/></clipPath>
+    <marker id="up" viewBox="0 0 10 10" refX="5" refY="2" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M0 9 L5 0 L10 9 z" fill="#3d5278"/>
+    </marker>
+  </defs>
+
+  <!-- header -->
+  <text class="mono lab" x="24" y="26">WHAT HAPPENS TO THE DRY MATTER</text>
+  <text class="sans" x="24" y="48" font-size="14" fill="#64748b">100 buckets of feedstock in &#183; design basis at 12% dry solids</text>
+  <line x1="24" y1="62" x2="936" y2="62" stroke="#d4dff0" stroke-width="1.2"/>
+
+  <!-- biogas out -->
+  <rect x="24" y="80" width="380" height="64" rx="6" fill="#f7f9fc" stroke="#d4dff0" stroke-width="1.4"/>
+  <text class="mono lab" x="40" y="104">BIOGAS RELEASED</text>
+  <text class="sans" x="40" y="126" font-size="12.5" fill="#64748b">CH&#8324; 60% &#183; CO&#8322; 40%</text>
+  <text class="sans" x="330" y="127" font-size="30" font-weight="600" fill="#0034aa" text-anchor="end">8.7</text>
+  <text class="sans unit" x="338" y="127">buckets</text>
+  <line x1="214" y1="200" x2="214" y2="152" stroke="#3d5278" stroke-width="2.4" marker-end="url(#up)"/>
+
+  <!-- tank -->
+  <rect x="24" y="210" width="380" height="200" rx="14" fill="#ffffff" stroke="#64748b" stroke-width="3"/>
+  <g clip-path="url(#inner)">
+    <rect x="30" y="236" width="368" height="170" fill="#cfe0f7"/>
+    <line x1="30" y1="236" x2="398" y2="236" stroke="#8fb0de" stroke-width="2"/>
+    <g stroke="#a9c4e8" stroke-width="1" opacity=".7">
+      <line x1="30" y1="266" x2="398" y2="266"/><line x1="30" y1="296" x2="398" y2="296"/>
+      <line x1="30" y1="326" x2="398" y2="326"/><line x1="30" y1="356" x2="398" y2="356"/>
+    </g>
+    <g fill="#ffffff" stroke="#a9c4e8" stroke-width="1">
+      <circle cx="62"  cy="262" r="3.5"/><circle cx="104" cy="288" r="6"/><circle cx="148" cy="256" r="4"/>
+      <circle cx="196" cy="276" r="6.5"/><circle cx="236" cy="252" r="3.5"/><circle cx="282" cy="292" r="5"/>
+      <circle cx="326" cy="262" r="4"/><circle cx="364" cy="284" r="5.5"/><circle cx="84"  cy="326" r="4.5"/>
+      <circle cx="132" cy="344" r="3.5"/><circle cx="176" cy="318" r="5"/><circle cx="224" cy="340" r="4"/>
+      <circle cx="268" cy="322" r="6"/><circle cx="318" cy="350" r="3.5"/><circle cx="360" cy="330" r="4.5"/>
+      <circle cx="110" cy="372" r="3"/><circle cx="300" cy="372" r="3.5"/>
+    </g>
+    <rect x="30" y="390" width="368" height="16" fill="#7a5230"/>
+    <g fill="#2e9e6b">
+      <circle cx="44"  cy="397" r="3.2"/><circle cx="60"  cy="397" r="3.2"/><circle cx="76"  cy="397" r="3.2"/>
+      <circle cx="92"  cy="397" r="3.2"/><circle cx="108" cy="397" r="3.2"/><circle cx="124" cy="397" r="3.2"/>
+      <circle cx="140" cy="397" r="3.2"/><circle cx="156" cy="397" r="3.2"/><circle cx="172" cy="397" r="3.2"/>
+      <circle cx="188" cy="397" r="3.2"/><circle cx="204" cy="397" r="3.2"/><circle cx="220" cy="397" r="3.2"/>
+      <circle cx="236" cy="397" r="3.2"/><circle cx="252" cy="397" r="3.2"/><circle cx="268" cy="397" r="3.2"/>
+      <circle cx="284" cy="397" r="3.2"/><circle cx="300" cy="397" r="3.2"/><circle cx="316" cy="397" r="3.2"/>
+      <circle cx="332" cy="397" r="3.2"/><circle cx="348" cy="397" r="3.2"/><circle cx="364" cy="397" r="3.2"/>
+      <circle cx="380" cy="397" r="3.2"/>
+    </g>
+  </g>
+  <text class="mono lab" x="30"  y="432" fill="#7a5230" style="fill:#7a5230">DRY MATTER</text>
+  <text class="mono lab" x="168" y="432" style="fill:#5b86bd">WATER</text>
+  <text class="mono lab" x="262" y="432" style="fill:#2e9e6b">N &#183; P &#183; K NUTRIENTS</text>
+
+  <!-- row 1: dry matter -->
+  <text class="mono lab" x="450" y="98" style="fill:#7a5230">DRY MATTER</text>
+  <text class="sans" x="450" y="138"><tspan class="num">4.2</tspan><tspan class="unit" dx="8">buckets</tspan></text>
+  <rect class="track" x="706" y="116" width="170" height="16" rx="8"/>
+  <rect x="706" y="116" width="60" height="16" rx="8" fill="#7a5230"/>
+  <text class="sans dlt" x="936" y="130" text-anchor="end" style="fill:#7a5230">&#8722;65%</text>
+  <text class="sans desc" x="450" y="162">the organic fraction &#8212; this is what becomes methane</text>
+
+  <!-- row 2: water -->
+  <text class="mono lab" x="450" y="188" style="fill:#5b86bd">WATER</text>
+  <text class="sans" x="450" y="228"><tspan class="num">87.1</tspan><tspan class="unit" dx="8">buckets</tspan></text>
+  <rect class="track" x="706" y="206" width="170" height="16" rx="8"/>
+  <rect x="706" y="206" width="168" height="16" rx="8" fill="#6a94c4"/>
+  <text class="sans dlt" x="936" y="220" text-anchor="end" style="fill:#5b86bd">&#8722;1%</text>
+  <text class="sans desc" x="450" y="252">almost untouched &#8212; we digest the material, not the water</text>
+
+  <!-- row 3: total -->
+  <text class="mono lab" x="450" y="278">TOTAL IN THE TANK</text>
+  <text class="sans" x="450" y="318"><tspan class="num">91.3</tspan><tspan class="unit" dx="8">buckets</tspan></text>
+  <rect class="track" x="706" y="296" width="170" height="16" rx="8"/>
+  <rect x="706" y="296" width="155" height="16" rx="8" fill="#3d5278"/>
+  <text class="sans dlt" x="936" y="310" text-anchor="end" style="fill:#3d5278">&#8722;9%</text>
+  <text class="sans desc" x="450" y="342">the level barely moves, because water is 88% of it</text>
+
+  <!-- row 4: nutrients -->
+  <text class="mono lab" x="450" y="368" style="fill:#2e9e6b">NUTRIENTS &#183; N &#183; P &#183; K</text>
+  <text class="sans" x="450" y="406" font-size="30" font-weight="600" fill="#2e9e6b">All still here</text>
+  <text class="sans" x="936" y="404" font-size="28" font-weight="600" fill="#2e9e6b" text-anchor="end">2.9&#215;</text>
+  <text class="sans desc" x="936" y="422" text-anchor="end">more concentrated per tonne of dry matter</text>
+  <g fill="#2e9e6b">
+    <circle cx="454" cy="426" r="3"/><circle cx="468" cy="426" r="3"/><circle cx="482" cy="426" r="3"/><circle cx="496" cy="426" r="3"/>
+    <circle cx="510" cy="426" r="3"/><circle cx="524" cy="426" r="3"/><circle cx="538" cy="426" r="3"/><circle cx="552" cy="426" r="3"/>
+    <circle cx="566" cy="426" r="3"/><circle cx="580" cy="426" r="3"/><circle cx="594" cy="426" r="3"/><circle cx="608" cy="426" r="3"/>
+  </g>
+  <text class="sans desc" x="450" y="448">no gaseous route out &#8212; nitrogen, phosphorus and potassium stay in the digestate</text>
+
+  <!-- takeaway -->
+  <rect x="24" y="466" width="912" height="50" rx="8" fill="#0d1b2e"/>
+  <text class="sans" x="44" y="498" font-size="20" font-weight="500" fill="#ffffff">Nine buckets left the digester. Eight of them were dry matter.</text>
+</svg>
