@@ -206,7 +206,7 @@ main:focus{outline:none}
   background:linear-gradient(180deg,rgba(13,27,46,.5) 0%,rgba(8,52,120,.5) 55%,rgba(13,27,46,.76) 100%)}
 .hero .wrap{width:100%}
 .hero__mark{height:26px;width:auto;margin-bottom:1.6rem}
-.hero h1{font-weight:500;font-size:clamp(1.5rem,1.15rem + 1.4vw,2.1rem);line-height:1.38;
+.hero h1{font-weight:500;font-size:clamp(1.85rem,1.2rem + 2.6vw,3rem);line-height:1.18;text-wrap:balance;
   letter-spacing:-.008em;max-width:42rem;color:#fff}
 .hero h1 em{font-style:normal;color:#9fc6ff}
 .hero__sub{margin-top:1.2rem;font-size:1.0625rem;color:rgba(255,255,255,.86);max-width:34rem}
