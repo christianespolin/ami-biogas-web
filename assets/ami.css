@@ -40,7 +40,7 @@
   --wrap: 1140px;
   --measure: 42rem;
   --pad-x: clamp(1.25rem, 5vw, 2.5rem);
-  --section-y: clamp(3.5rem, 7.5vw, 6rem);
+  --section-y: clamp(3rem, 5.5vw, 4.5rem);
 }
 
 /* ---------- 3. Base --------------------------------------- */
@@ -200,7 +200,7 @@ main:focus{outline:none}
 
 /* hero — full-bleed photo, white text */
 .hero{position:relative;color:#fff;isolation:isolate;
-  padding-block:clamp(4rem,12vw,8rem);min-height:min(88vh,760px);display:flex;align-items:center}
+  padding-block:clamp(3.5rem,9vw,6rem);min-height:min(80vh,640px);display:flex;align-items:center}
 .hero__bg{position:absolute;inset:0;z-index:-2;object-fit:cover;width:100%;height:100%}
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;
   background:linear-gradient(180deg,rgba(13,27,46,.5) 0%,rgba(8,52,120,.5) 55%,rgba(13,27,46,.76) 100%)}
@@ -261,7 +261,7 @@ main:focus{outline:none}
 /* team */
 .team{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(1.1rem,2.5vw,1.9rem)}
 .team__card figure{margin:0}
-.team__mug{width:100%;max-width:132px;aspect-ratio:1;object-fit:cover;border-radius:50%;
+.team__mug{width:100%;max-width:112px;aspect-ratio:1;object-fit:cover;border-radius:50%;
   background:var(--wash);margin-bottom:.9rem}
 .team__card h3{font-size:.95rem;line-height:1.3}
 .team__role{font-family:var(--f-mono);font-size:.7rem;letter-spacing:.02em;color:var(--ami);text-transform:uppercase;margin:.25rem 0 .55rem}

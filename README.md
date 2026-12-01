@@ -27,8 +27,8 @@ Everything is hardcoded and meant to be edited by hand.
 | All copy and every figure | `index.html` |
 | Colours, type, spacing, layout | `assets/ami.css` (tokens are at the top, under `:root`) |
 | Logo | `assets/ami-logo.svg`, also inlined once in `index.html` as `<symbol id="wm">` |
-| Diagrams | `assets/model.svg`, `assets/digester.svg`, `assets/methane-chart.svg` |
-| Photography | `assets/hero-plant.webp`, `assets/ref/`, `assets/team/` |
+| Diagrams | `assets/model.svg`, `assets/digester.svg` |
+| Photography | `assets/hero-plant.webp`, `assets/team/` |
 | Social share card | `assets/og.jpg` (1200 × 630) |
 
 Figures live in plain text in `index.html` — search for the number and change it. The section labels, headings and footnote lines follow the same pattern throughout, so a new section can be copied from an existing one.
