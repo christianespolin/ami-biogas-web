@@ -27,7 +27,7 @@ Everything is hardcoded and meant to be edited by hand.
 | All copy and every figure | `index.html` |
 | Colours, type, spacing, layout | `assets/ami.css` (tokens are at the top, under `:root`) |
 | Logo | `assets/ami-logo.svg`, also inlined once in `index.html` as `<symbol id="wm">` |
-| Diagrams | `assets/model.svg`, `assets/digester.svg`, `assets/dry-matter.svg`, `assets/methane-chart.svg` |
+| Diagrams | `assets/model.svg`, `assets/digester.svg`, `assets/methane-chart.svg` |
 | Photography | `assets/hero-plant.webp`, `assets/ref/`, `assets/team/` |
 | Social share card | `assets/og.jpg` (1200 × 630) |
 
